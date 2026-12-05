@@ -1,4 +1,4 @@
-name: Build ESP32 Firmware & Deploy Web Flasher
+name: Build ESP32 Firmware & Deploy Web Flasher.
 
 on:
   push:
